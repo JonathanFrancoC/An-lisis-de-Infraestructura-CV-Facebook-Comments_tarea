@@ -1,0 +1,47 @@
+{
+  "name": "cv-profesional-facebook-comments",
+  "version": "1.0.0",
+  "description": "CV Profesional con integración de Facebook Comments - Documentación de infraestructura técnica",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process needed for static site'",
+    "test": "echo 'No tests specified'",
+    "serve": "npx serve .",
+    "deploy": "echo 'Deploy to your hosting service'"
+  },
+  "keywords": [
+    "cv",
+    "curriculum",
+    "facebook-comments",
+    "html",
+    "css",
+    "javascript",
+    "responsive",
+    "portfolio"
+  ],
+  "author": "Desarrollador Full Stack",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/cv-profesional-facebook-comments.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/cv-profesional-facebook-comments/issues"
+  },
+  "homepage": "https://tu-dominio.com/cv",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
